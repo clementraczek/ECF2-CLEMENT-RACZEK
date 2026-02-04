@@ -1,4 +1,4 @@
-# Projet d'Analyse de Performance Énergétique Urbaine
+# Analyse et prediction de la consommation energetique des batiments publics
 
 ## Description du Projet
 Analyse massive de 1 000 bâtiments publics (18,7 millions de relevés). L'objectif est de croiser les flux de consommations (eau, gaz, électricité) et les données météo pour identifier les passoires thermiques, détecter les anomalies de télérelève et prioriser les rénovations énergétiques.
